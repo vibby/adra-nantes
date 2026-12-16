@@ -153,3 +153,7 @@ address{font-style:normal}
 .faq details p{margin:.75rem 0 0}
 .more{display:inline-block;margin-top:.5rem;font-weight:700;color:var(--g-l)}
 .more.on-light{color:var(--g)}
+.hero.plain{min-height:0}
+.hero.plain::after{display:none}
+.hero.plain .wrap{padding-top:8rem;padding-bottom:3.5rem}
+.legal h2{font-size:1.5rem;margin-top:2.25rem}
