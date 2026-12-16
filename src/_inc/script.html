@@ -1,0 +1,8 @@
+<script>
+(function(){var n=document.getElementById('nav'),b=n.querySelector('.burger');
+function t(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}
+b.onclick=function(){t(!n.classList.contains('open'))};
+n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){t(false)})});
+var m=document.querySelector('#map button');if(m)m.onclick=function(){var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Plan d’accès : 42 bd Auguste Péneau, Nantes';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.replaceWith(f)};
+document.getElementById('y').textContent=new Date().getFullYear()})();
+</script>

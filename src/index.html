@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADRA Nantes – Maraudes et solidarité à Nantes | Association</title>
-<meta name="description" content="ADRA Nantes, antenne locale d’ADRA France : maraudes, repas chauds, aide d’urgence et cohésion sociale à Nantes. Devenez bénévole ou faites un don.">
+<meta name="description" content="ADRA Nantes, antenne d’ADRA France : maraudes chaque dimanche, repas chauds, colis, sorties solidaires à Nantes. Devenez bénévole ou faites un don.">
 <link rel="canonical" href="https://adra-nantes.fr/">
 <meta name="theme-color" content="#094236">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="ADRA Nantes">
-<meta property="og:title" content="ADRA Nantes – Changer le monde. Une vie à la fois.">
-<meta property="og:description" content="Maraudes, aide d’urgence et cohésion sociale à Nantes. Rejoignez nos bénévoles ou soutenez nos actions.">
+<meta property="og:title" content="ADRA Nantes – Justice, compassion et amour">
+<meta property="og:description" content="Maraudes chaque dimanche, repas chauds et solidarité à Nantes. Rejoignez nos bénévoles ou soutenez nos actions.">
 <meta property="og:url" content="https://adra-nantes.fr/">
 <meta property="og:image" content="https://adra-nantes.fr/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,165 +25,18 @@
 <link rel="preload" as="image" type="image/avif" href="/assets/img/hero-480.avif" media="(max-width:600px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/avif" href="/assets/img/hero-800.avif" media="(min-width:601px)" fetchpriority="high">
 <style>
-@font-face{font-family:Mulish;font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/mulish-fr.woff2) format("woff2")}
-:root{--g:#087f66;--g-d:#094236;--g-l:#3fd1ac;--navy:#0b0b1f;--ink:#171718;--txt:#3b3d42;--muted:#6b6f76;--bg2:#f4f7f6;--w:1140px}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 1.0625rem/1.65 Mulish,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--txt);background:#fff}
-img,svg{display:block;max-width:100%;height:auto}
-a{color:var(--g)}
-h1,h2,h3,h4{font-weight:800;line-height:1.15;color:var(--ink);margin:0 0 .5em}
-h2{font-size:clamp(2rem,4.5vw,3rem)}
-h3{font-size:1.35rem;font-weight:700}
-p{margin:0 0 1em}
-.wrap{max-width:var(--w);margin:0 auto;padding:0 1.25rem}
-.sec{padding:clamp(4rem,9vw,6.5rem) 0;scroll-margin-top:1rem}
-.dark{background:var(--navy);color:#c9cbd6}
-.dark h2,.dark h3{color:#fff}
-.green{background:var(--g-d);color:#d5e9e3}
-.green h2{color:#fff}
-.lead{font-size:1.2rem}
-.c{text-align:center}
-.ico{width:1.5em;height:1.5em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:.6rem 1rem;z-index:9}
-.skip:focus{left:.5rem}
-/* boutons */
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:4px;background:var(--g);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--g);transition:background .2s,color .2s,border-color .2s}
-.btn:hover,.btn:focus-visible{background:#06654f;border-color:#06654f}
-.btn.ghost{background:transparent;border-color:#fff}
-.btn.ghost:hover,.btn.ghost:focus-visible{background:#fff;color:var(--g-d)}
-.btn.light{background:#fff;color:var(--g-d);border-color:#fff}
-.btn.light:hover,.btn.light:focus-visible{background:var(--g-l);border-color:var(--g-l)}
-:focus-visible{outline:3px solid var(--g-l);outline-offset:2px}
-/* en-tête */
-.top{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:1rem}
-.brand{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
-.brand svg{width:44px;height:51px}
-.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.6rem}
-.nav a{color:#fff;text-decoration:none;font-weight:600;padding:.4rem 0;border-bottom:2px solid transparent}
-.nav a:hover,.nav a:focus-visible{border-color:var(--g-l)}
-.nav .don{background:var(--g);padding:.5rem 1rem;border-radius:4px;border:0}
-.nav .don:hover{background:#06654f}
-.burger{display:none;background:none;border:0;color:#fff;padding:.5rem;cursor:pointer}
-.burger span,.burger span::before,.burger span::after{display:block;width:26px;height:2px;background:currentColor;position:relative;transition:transform .2s}
-.burger span::before,.burger span::after{content:"";position:absolute}
-.burger span::before{top:-8px}.burger span::after{top:8px}
-@media (max-width:860px){
-.burger{display:block}
-.nav ul{display:none;position:absolute;top:100%;left:1rem;right:1rem;flex-direction:column;gap:0;background:var(--g-d);border-radius:6px;padding:.5rem 1.25rem;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.nav.open ul{display:flex}
-.nav li a{display:block;padding:.8rem 0}
-.nav li+li{border-top:1px solid rgba(255,255,255,.12)}
-.nav .don{text-align:center;margin:.6rem 0}
-.nav.open .burger span{transform:rotate(45deg)}
-.nav.open .burger span::before{transform:translateY(8px) rotate(-90deg)}
-.nav.open .burger span::after{opacity:0}
-}
-/* hero */
-.hero{position:relative;min-height:min(92vh,760px);display:grid;place-items:center;text-align:center;color:#fff;background:var(--g-d);overflow:hidden}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,30,25,.65),rgba(4,30,25,.45) 50%,rgba(4,30,25,.75))}
-.hero .wrap{position:relative;z-index:1;padding-top:7rem;padding-bottom:4rem}
-.hero h1{color:#fff;font-size:clamp(3rem,10vw,5.5rem);letter-spacing:-.02em;margin-bottom:.2em}
-.hero p{font-size:clamp(1.2rem,2.6vw,1.5rem);font-weight:600;margin-bottom:2rem}
-.hero .btns{justify-content:center}
-/* qui sommes-nous */
-.about{display:grid;gap:3rem;align-items:center}
-.about h3{font-weight:600;font-size:1.3rem;line-height:1.45}
-.about img{border-radius:6px;width:100%;aspect-ratio:5/4;object-fit:cover}
-@media (min-width:860px){.about{grid-template-columns:5fr 7fr}}
-/* actions */
-.act{display:grid;gap:3rem}
-.act ul{list-style:none;margin:0;padding:0;display:grid;gap:2.25rem}
-.act li{display:flex;gap:1.25rem}
-.act .ico{width:2.4rem;height:2.4rem;color:var(--g-l);margin-top:.15rem}
-.act p{margin:0}
-@media (min-width:860px){.act{grid-template-columns:1fr 1fr}}
-/* témoignages */
-.quotes{display:grid;gap:2rem;max-width:820px;margin:3rem auto 0}
-.quotes figure{margin:0;background:var(--bg2);border-radius:8px;padding:1.75rem}
-.quotes .who{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
-.quotes img{width:80px;height:100px;border-radius:6px;object-fit:cover}
-.quotes cite{font-style:normal;font-weight:700;font-size:1.25rem;color:var(--ink);display:block}
-.tag{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--g)}
-.quotes blockquote{margin:0;font-size:1.1rem}
-@media (min-width:700px){.quotes{grid-template-columns:1fr 1fr}}
-/* cta */
-.cta{max-width:760px;margin:0 auto;text-align:center}
-.cta .btns{justify-content:center;margin-top:2rem}
-/* partenaires */
-.partners{background:var(--ink);padding:3rem 0}
-.partners .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2.5rem 4rem}
-.partners h2{color:var(--g-l);font-size:1.8rem;margin:0}
-.partners ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2.5rem 3.5rem}
-.partners a{display:block;color:#fff;opacity:.85;transition:opacity .2s}
-.partners a:hover,.partners a:focus-visible{opacity:1}
-.partners img,.partners svg{height:50px;width:auto}
-/* bureau */
-.team{display:grid;gap:2.5rem;margin-top:3rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.team article{text-align:center}
-.team img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto 1rem}
-.team h3{margin:0 0 .25rem}
-.team .tag{color:var(--g-l);margin-bottom:.75rem}
-/* contact */
-.contact{display:grid;background:var(--navy)}
-.contact .info{padding:clamp(3.5rem,8vw,6rem) clamp(1.25rem,6vw,5rem);color:#c9cbd6}
-.contact h2{color:#fff}
-address{font-style:normal}
-.contact ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.1rem}
-.contact li{display:flex;align-items:center;gap:.9rem}
-.contact li .ico{color:var(--g-l)}
-.contact li a{color:#fff;text-decoration:none}
-.contact li a:hover{text-decoration:underline}
-.map{position:relative;min-height:340px;background:#1f2a2c}
-.map button,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map button{cursor:pointer;background:linear-gradient(135deg,#1d3a35,#0f1f1c);color:#fff;font:inherit;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem}
-.map button .ico{width:2.6rem;height:2.6rem;color:var(--g-l)}
-.map button small{font-weight:400;opacity:.75;max-width:26ch}
-@media (min-width:860px){.contact{grid-template-columns:1fr 1fr}.map{order:-1}}
-/* pied */
-.foot{background:var(--g-d);color:#cfe3dd;padding:1.5rem 0;font-size:.95rem}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
-.foot a{color:#fff}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+{{INC style.css}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"NGO","@id":"https://adra-nantes.fr/#org","name":"ADRA Nantes","alternateName":"Agence Adventiste d’Aide et de Développement – antenne de Nantes","url":"https://adra-nantes.fr/","logo":"https://adra-nantes.fr/assets/img/icon-512.png","image":"https://adra-nantes.fr/assets/img/og-image.jpg","slogan":"Changer le monde. Une vie à la fois.","description":"Antenne nantaise d’ADRA France : maraudes, repas chauds, aide d’urgence et cohésion sociale.","email":"contact@adra-nantes.fr","telephone":"+33768636281","address":{"@type":"PostalAddress","streetAddress":"42 boulevard Auguste Péneau","postalCode":"44300","addressLocality":"Nantes","addressRegion":"Pays de la Loire","addressCountry":"FR"},"areaServed":{"@type":"City","name":"Nantes"},"parentOrganization":{"@type":"NGO","name":"ADRA France","url":"https://adra.fr/"},"sameAs":["https://metropole.nantes.fr/infonantes/association/23343-adra"],"member":[{"@type":"OrganizationRole","roleName":"Responsable d’antenne","member":{"@type":"Person","name":"Nicole Courla"}},{"@type":"OrganizationRole","roleName":"Trésorière","member":{"@type":"Person","name":"Bélynda Bouttier"}},{"@type":"OrganizationRole","roleName":"Secrétaire","member":{"@type":"Person","name":"Michel Némorin"}}]},
+{"@type":"NGO","@id":"https://adra-nantes.fr/#org","name":"ADRA Nantes","alternateName":"Agence Adventiste d’Aide et de Développement – antenne de Nantes","url":"https://adra-nantes.fr/","logo":"https://adra-nantes.fr/assets/img/icon-512.png","image":"https://adra-nantes.fr/assets/img/og-image.jpg","slogan":"Justice, compassion et amour.","description":"Antenne nantaise d’ADRA France, ONG humanitaire loi 1901 : maraudes chaque dimanche, repas chauds, colis, sorties solidaires.","email":"contact@adra-nantes.fr","telephone":"+33768636281","address":{"@type":"PostalAddress","streetAddress":"42 boulevard Auguste Péneau","postalCode":"44300","addressLocality":"Nantes","addressRegion":"Pays de la Loire","addressCountry":"FR"},"areaServed":{"@type":"City","name":"Nantes"},"parentOrganization":{"@type":"NGO","name":"ADRA France","url":"https://adra.fr/"},"sameAs":["https://metropole.nantes.fr/infonantes/association/23343-adra"],"member":[{"@type":"OrganizationRole","roleName":"Coordinatrice","member":{"@type":"Person","name":"Nicole Courla"}},{"@type":"OrganizationRole","roleName":"Trésorière","member":{"@type":"Person","name":"Bélynda Bouttier"}},{"@type":"OrganizationRole","roleName":"Secrétaire","member":{"@type":"Person","name":"Michel Némorin"}}]},
 {"@type":"WebSite","@id":"https://adra-nantes.fr/#site","url":"https://adra-nantes.fr/","name":"ADRA Nantes","inLanguage":"fr-FR","publisher":{"@id":"https://adra-nantes.fr/#org"}}
 ]}
 </script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="0 0 822 952" fill="currentColor">{{LOGO}}</symbol>
-<symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
-<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
-<symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
-<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-<symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/></symbol>
-</svg>
-<a class="skip" href="#main">Aller au contenu</a>
-
-<header class="top">
-<div class="wrap">
-<a class="brand" href="/" aria-label="ADRA Nantes – accueil"><svg aria-hidden="true"><use href="#logo"/></svg><span>ADRA Nantes</span></a>
-<nav class="nav" id="nav" aria-label="Menu principal">
-<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span></button>
-<ul id="menu">
-<li><a href="#qui-sommes-nous">Qui sommes-nous ?</a></li>
-<li><a href="#notre-action">Notre action</a></li>
-<li><a href="#bureau">Le bureau</a></li>
-<li><a href="#contact">Contact</a></li>
-<li><a class="don" href="https://www.helloasso.com/associations/adrafrance/formulaires/3" rel="noopener">Faire un don</a></li>
-</ul>
-</nav>
-</div>
-</header>
+{{INC sprite.svg}}
+{{INC header.html}}
 
 <main id="main">
 <section class="hero" aria-labelledby="titre">
@@ -195,9 +48,9 @@ address{font-style:normal}
 </picture>
 <div class="wrap">
 <h1 id="titre">ADRA Nantes</h1>
-<p>Changer le monde. Une vie à la fois.</p>
+<p>Justice, compassion et amour.</p>
 <div class="btns">
-<a class="btn" href="#notre-action">Notre action</a>
+<a class="btn" href="#nos-actions">Nos actions</a>
 <a class="btn ghost" href="#contact">Nous contacter</a>
 </div>
 </div>
@@ -207,8 +60,9 @@ address{font-style:normal}
 <div class="wrap about">
 <div>
 <h2 id="t-qui">Qui sommes-nous ?</h2>
-<h3>Des bénévoles nantais engagés auprès des personnes isolées ou en situation de précarité.</h3>
-<p>Nous sommes l’antenne locale d’<a href="https://adra.fr/">ADRA France</a>, l’Agence Adventiste d’Aide et de Développement. Au cœur de Nantes, nous organisons des maraudes, apportons une aide d’urgence et créons du lien entre ceux qui ont besoin d’aide et ceux qui peuvent en offrir.</p>
+<h3>Aimer, donner, recevoir et partager : ce sont les mots d’ordre de l’association.</h3>
+<p>ADRA Nantes est une antenne d’<a href="https://adra.fr/">ADRA France</a>, ONG humanitaire régie par la loi de 1901. Elle a pour mission de venir en aide aux personnes dans le besoin.</p>
+<p>À Nantes, ADRA est principalement reconnue pour ses <strong>maraudes</strong> : c’est le cœur de ses missions.</p>
 <div class="btns"><a class="btn" href="#contact">Nous contacter</a></div>
 </div>
 <picture>
@@ -218,21 +72,44 @@ address{font-style:normal}
 </div>
 </section>
 
-<section class="sec dark" id="notre-action" aria-labelledby="t-action">
-<div class="wrap act">
+<section class="sec dark" id="nos-actions" aria-labelledby="t-actions">
+<div class="wrap">
+<div class="feature">
 <div>
-<h2 id="t-action">Notre action</h2>
-<p class="lead">Offrir à ceux qui en ont le plus besoin, sans distinction de couleur, de religion ou de parcours. Voilà notre credo.</p>
+<h2 id="t-actions">Nos actions</h2>
+<p class="kicker">Le cœur de notre mission</p>
+<h3 class="big">Les maraudes, chaque dimanche</h3>
+<p>Un repas chaud et équilibré, préparé avec soin par nos cuisiniers et cuisinières, est distribué chaque dimanche. Un point de rendez-vous et un parcours dans le centre-ville de Nantes vous permettent de retrouver nos équipes, prêtes à servir.</p>
+<p>Sur le terrain, nos bénévoles veillent au bon déroulement de la préparation et de la distribution, et s’assurent que les bénéficiaires ne manquent de rien.</p>
+<a class="more" href="/maraudes/">En savoir plus sur les maraudes →</a>
 </div>
-<ul>
-<li><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg><div><h3>Maraudes</h3><p>Nous organisons des tournées pour offrir un repas chaud et un moment de réconfort à tous ceux qui viennent à nous.</p></div></li>
-<li><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><div><h3>Soutien affectif et effectif</h3><p>Nous menons des actions de soutien ciblées pour les situations de détresse et d’urgence.</p></div></li>
-<li><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg><div><h3>Cohésion sociale</h3><p>Nous croyons que chacun a une place à prendre dans la société, et nous nous efforçons de rapprocher les besoins des ressources.</p></div></li>
+<picture><source type="image/avif" srcset="/assets/img/action-maraudes-400.avif 400w,/assets/img/action-maraudes-800.avif 800w" sizes="(min-width:860px) 540px,calc(100vw - 2.5rem)"><img src="/assets/img/action-maraudes-400.webp" srcset="/assets/img/action-maraudes-400.webp 400w,/assets/img/action-maraudes-800.webp 800w" sizes="(min-width:860px) 540px,calc(100vw - 2.5rem)" width="800" height="600" alt="Équipe de bénévoles ADRA en gilets dans le centre-ville de Nantes" decoding="async"></picture>
+</div>
+<h3 class="subhead">Et aussi…</h3>
+<ul class="cards">
+<li><picture><source type="image/avif" srcset="/assets/img/action-repas-400.avif 400w,/assets/img/action-repas-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/action-repas-400.webp" srcset="/assets/img/action-repas-400.webp 400w,/assets/img/action-repas-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Bénévoles et partenaires réunis lors d’une vente de repas" loading="lazy" decoding="async"></picture><h4>Vente de repas</h4><p>En partenariat avec AXA Atout Cœur.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/action-enfants-400.avif 400w,/assets/img/action-enfants-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/action-enfants-400.webp" srcset="/assets/img/action-enfants-400.webp 400w,/assets/img/action-enfants-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Groupe d’enfants et d’accompagnateurs lors d’une sortie" loading="lazy" decoding="async"></picture><h4>Sorties avec les enfants</h4><p>En partenariat avec AXA Atout Cœur.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/action-vide-grenier-400.avif 400w,/assets/img/action-vide-grenier-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/action-vide-grenier-400.webp" srcset="/assets/img/action-vide-grenier-400.webp 400w,/assets/img/action-vide-grenier-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Stand de vide-greniers tenu par une bénévole" loading="lazy" decoding="async"></picture><h4>Vide-greniers et appels aux dons</h4><p>Pour réunir les ressources nécessaires à nos actions.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/action-solidairhiver-400.avif 400w,/assets/img/action-solidairhiver-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/action-solidairhiver-400.webp" srcset="/assets/img/action-solidairhiver-400.webp 400w,/assets/img/action-solidairhiver-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Bénévoles d’ADRA lors de l’opération Solidair’hiver" loading="lazy" decoding="async"></picture><h4>Solidair’hiver et Solidair’été</h4><p>Nos opérations solidaires de l’hiver et de l’été.</p></li>
 </ul>
 </div>
 </section>
 
-<section class="sec" id="temoignages" aria-labelledby="t-temoignages">
+<section class="sec" id="qui-organise" aria-labelledby="t-orga">
+<div class="wrap">
+<h2 class="c" id="t-orga">Qui organise ?</h2>
+<p class="lead c narrow">Beaucoup de personnes sont à l’œuvre pour aider et secourir. Ensemble, nous sommes solidaires.</p>
+<ul class="cards light">
+<li><picture><source type="image/avif" srcset="/assets/img/orga-cuisiniers-400.avif 400w,/assets/img/orga-cuisiniers-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/orga-cuisiniers-400.webp" srcset="/assets/img/orga-cuisiniers-400.webp 400w,/assets/img/orga-cuisiniers-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Bénévoles en cuisine préparant un repas" loading="lazy" decoding="async"></picture><h3>Cuisiniers et cuisinières</h3><p>Ils préparent avec soin le repas chaud et équilibré servi lors des maraudes.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/orga-benevoles-400.avif 400w,/assets/img/orga-benevoles-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/orga-benevoles-400.webp" srcset="/assets/img/orga-benevoles-400.webp 400w,/assets/img/orga-benevoles-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Équipe de bénévoles en gilets jaunes lors d’une maraude" loading="lazy" decoding="async"></picture><h3>Chefs d’équipe et bénévoles</h3><p>Répartis en quatre équipes et une équipe de renfort, ils assurent la préparation et la distribution sur le terrain.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/orga-petites-mains-400.avif 400w,/assets/img/orga-petites-mains-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/orga-petites-mains-400.webp" srcset="/assets/img/orga-petites-mains-400.webp 400w,/assets/img/orga-petites-mains-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Bénévoles récupérant des denrées à la Banque alimentaire" loading="lazy" decoding="async"></picture><h3>Les petites mains invisibles</h3><p>Organisation, rangement, préparation et livraison de colis, collecte des denrées à la Banque alimentaire… Invisibles, et pourtant bien là.</p></li>
+<li><picture><source type="image/avif" srcset="/assets/img/orga-donateurs-400.avif 400w,/assets/img/orga-donateurs-800.avif 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)"><img src="/assets/img/orga-donateurs-400.webp" srcset="/assets/img/orga-donateurs-400.webp 400w,/assets/img/orga-donateurs-800.webp 800w" sizes="(min-width:1000px) 270px,(min-width:600px) 45vw,calc(100vw - 2.5rem)" width="800" height="600" alt="Coffre de voiture rempli de fruits et légumes collectés" loading="lazy" decoding="async"></picture><h3>Sans oublier les donateurs</h3><p>Des donateurs généreux nous soutiennent : sans eux, rien ne serait possible.</p></li>
+</ul>
+<p class="c" style="margin-top:2.5rem"><a class="btn" href="/devenir-benevole/">Rejoindre l’équipe</a></p>
+</div>
+</section>
+
+<section class="sec soft" id="temoignages" aria-labelledby="t-temoignages">
 <div class="wrap">
 <h2 class="c" id="t-temoignages">Témoignages</h2>
 <div class="quotes">
@@ -248,72 +125,66 @@ address{font-style:normal}
 </div>
 </section>
 
+<section class="sec" id="partenaires" aria-labelledby="t-partenaires">
+<div class="wrap">
+<h2 class="c" id="t-partenaires">Nos partenaires</h2>
+<p class="lead c narrow">Tous solidaires, prêts à aider l’humain et à agir aussi pour l’environnement. Secourir, protéger, donner, recevoir, sans oublier l’amour du partage : c’est en partageant ces valeurs qu’ils sont devenus plus que des associés. Ce sont des appuis sur qui l’on peut compter.</p>
+<ul class="logos">
+<li><a href="https://adra.fr/" rel="noopener" aria-label="ADRA France"><svg aria-hidden="true" viewBox="0 0 822 952" style="width:48px;height:56px;color:#0a6b3a"><use href="#logo"/></svg></a></li>
+<li><img src="/assets/img/logo-axa-atout-coeur.webp" width="199" height="112" alt="AXA Atout Cœur" loading="lazy" decoding="async"></li>
+<li><a href="https://metropole.nantes.fr/infonantes/association/23343-adra" rel="noopener"><img src="/assets/img/logo-ville-de-nantes.webp" width="291" height="112" alt="Ville de Nantes" loading="lazy" decoding="async"></a></li>
+<li><img src="/assets/img/logo-ccas.webp" width="165" height="112" alt="CCAS de Nantes – Pôle solidarité" loading="lazy" decoding="async"></li>
+<li><img src="/assets/img/logo-siao44.webp" width="448" height="112" alt="SIAO 44 – de la rue au logement" loading="lazy" decoding="async"></li>
+<li><a href="https://www.banquealimentaire.org/" rel="noopener"><img src="/assets/img/logo-banques-alimentaires.webp" width="154" height="112" alt="Banques Alimentaires" loading="lazy" decoding="async"></a></li>
+<li><img src="/assets/img/logo-emmaus-eaux-vives.webp" width="179" height="112" alt="Association Les Eaux Vives – Emmaüs" loading="lazy" decoding="async"></li>
+<li><a href="https://soliguide.fr/fr" rel="noopener"><img src="/assets/img/logo-soliguide.webp" width="244" height="72" alt="Soliguide" loading="lazy" decoding="async" style="height:36px"></a></li>
+</ul>
+</div>
+</section>
+
+<section class="sec dark" id="evolution" aria-labelledby="t-evolution">
+<div class="wrap act">
+<div>
+<h2 id="t-evolution">Évolution et amélioration</h2>
+<p class="lead">L’antenne grandit et s’équipe pour mieux servir.</p>
+</div>
+<ul>
+<li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><p>Un réfrigérateur conforme aux normes sanitaires.</p></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><p>Des membres qui viennent de part et d’autre pour aider et soutenir.</p></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><p>De nouveaux partenaires associatifs.</p></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><p>Des donateurs généreux qui nous soutiennent.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="sec" id="bureau" aria-labelledby="t-bureau">
+<div class="wrap">
+<h2 class="c" id="t-bureau">Les membres du bureau</h2>
+<div class="team">
+<article><img src="/assets/img/bureau-coordinatrice.webp" width="120" height="120" alt="Nicole Courla" loading="lazy" decoding="async"><h3>Nicole Courla</h3><span class="tag">Coordinatrice</span><p>« Active dans le monde associatif, je souhaite avant tout être utile, là où je suis. »</p></article>
+<article><img src="/assets/img/bureau-tresoriere.webp" width="120" height="120" alt="Bélynda Bouttier" loading="lazy" decoding="async"><h3>Bélynda Bouttier</h3><span class="tag">Trésorière</span><p>« Je me considère au service de mon prochain. Pas au service des finances, qui ne sont qu’un moyen. »</p></article>
+<article><img src="/assets/img/bureau-secretaire.webp" width="120" height="120" alt="Michel Némorin" loading="lazy" decoding="async"><h3>Michel Némorin</h3><span class="tag">Secrétaire</span><p>« Le monde a besoin de compassion et de soutien ! »</p></article>
+</div>
+</div>
+</section>
+
 <section class="sec green" id="agir" aria-labelledby="t-agir">
 <div class="wrap cta">
-<h2 id="t-agir">Que pouvez-vous faire ?</h2>
-<p class="lead">Rejoignez nos bénévoles lors des maraudes ou soutenez nos actions par un don. Chaque geste compte.</p>
+<h2 id="t-agir">Vous aussi, rejoignez-nous</h2>
+<p class="lead">Donner, être sur le terrain, cuisiner ou œuvrer dans l’ombre : il y a une place pour chacun. Prenez contact avec les membres du bureau, ils vous indiqueront la marche à suivre.</p>
 <div class="btns">
-<a class="btn light" href="#contact">Participer aux maraudes</a>
+<a class="btn light" href="/devenir-benevole/">Devenir bénévole</a>
 <a class="btn ghost" href="https://www.helloasso.com/associations/adrafrance/formulaires/3" rel="noopener">Faire un don sur HelloAsso</a>
 </div>
 </div>
 </section>
 
-<section class="partners" aria-labelledby="t-partenaires">
-<div class="wrap">
-<h2 id="t-partenaires">Partenaires</h2>
-<ul>
-<li><a href="https://metropole.nantes.fr/infonantes/association/23343-adra" rel="noopener"><img src="/assets/img/logo-nantes.webp" width="224" height="100" alt="Nantes Métropole &amp; Ville" loading="lazy" decoding="async" style="width:112px"></a></li>
-<li><a href="https://adra.fr/" rel="noopener" aria-label="ADRA France"><svg aria-hidden="true" viewBox="0 0 822 952" style="width:43px"><use href="#logo"/></svg></a></li>
-<li><a href="https://soliguide.fr/fr" rel="noopener"><img src="/assets/img/logo-soliguide.webp" width="244" height="72" alt="Soliguide" loading="lazy" decoding="async" style="width:122px;height:36px"></a></li>
-</ul>
-</div>
-</section>
 
-<section class="sec dark" id="bureau" aria-labelledby="t-bureau">
-<div class="wrap">
-<h2 class="c" id="t-bureau">Notre bureau</h2>
-<div class="team">
-<article><img src="/assets/img/nicole.webp" width="120" height="120" alt="Nicole Courla" loading="lazy" decoding="async"><h3>Nicole Courla</h3><span class="tag">Responsable d’antenne</span><p>« Active dans le monde associatif, je souhaite avant tout être utile, là où je suis. »</p></article>
-<article><img src="/assets/img/belynda.webp" width="120" height="120" alt="Bélynda Bouttier" loading="lazy" decoding="async"><h3>Bélynda Bouttier</h3><span class="tag">Trésorière</span><p>« Je me considère au service de mon prochain. Pas au service des finances, qui ne sont qu’un moyen. »</p></article>
-<article><img src="/assets/img/michel.webp" width="120" height="120" alt="Michel Némorin" loading="lazy" decoding="async"><h3>Michel Némorin</h3><span class="tag">Secrétaire</span><p>« Le monde a besoin de compassion et de soutien ! »</p></article>
-</div>
-</div>
-</section>
-
-<section class="contact" id="contact" aria-labelledby="t-contact">
-<div class="info">
-<h2 id="t-contact">Contactez-nous</h2>
-<p class="lead">Vous avez des questions ? Besoin d’être aidé ? Envie de servir ?</p>
-<address>
-<ul>
-<li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+33768636281">07 68 63 62 81</a></li>
-<li><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:contact@adra-nantes.fr">contact@adra-nantes.fr</a></li>
-<li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=42+boulevard+Auguste+P%C3%A9neau+44300+Nantes" rel="noopener">42 bd Auguste Péneau, 44300 Nantes</a></li>
-<li><svg class="ico" aria-hidden="true"><use href="#i-bus"/></svg><span>Bus ligne 12, arrêt « Gagnerie »</span></li>
-</ul>
-</address>
-</div>
-<div class="map" id="map">
-<button type="button" data-src="https://maps.google.com/maps?q=42+bd+auguste+p%C3%A9neau%2C+nantes%2C+France&amp;output=embed&amp;z=15"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Afficher la carte<small>La carte est fournie par Google Maps et ne se charge qu’à votre demande.</small></button>
-</div>
-</section>
+{{INC contact.html}}
 </main>
 
-<footer class="foot">
-<div class="wrap">
-<p>© <span id="y">2026</span> ADRA Nantes – antenne locale d’<a href="https://adra.fr/">ADRA France</a></p>
-<p><a href="mailto:contact@adra-nantes.fr">contact@adra-nantes.fr</a></p>
-</div>
-</footer>
+{{INC footer.html}}
 
-<script>
-(function(){var n=document.getElementById('nav'),b=n.querySelector('.burger');
-function t(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}
-b.onclick=function(){t(!n.classList.contains('open'))};
-n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){t(false)})});
-var m=document.querySelector('#map button');m.onclick=function(){var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Plan d’accès : 42 bd Auguste Péneau, Nantes';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.replaceWith(f)};
-document.getElementById('y').textContent=new Date().getFullYear()})();
-</script>
+{{INC script.html}}
 </body>
 </html>

@@ -7,9 +7,19 @@ Les sources sont dans `src/` et le site prêt à publier dans `dist/`.
 2. Videz le dossier du site sur le serveur (souvent `www/` ou `public_html/`).
 3. Envoyez **tout le contenu** de `dist/`, y compris le fichier caché `.htaccess`.
 
+## Pages
+- `src/index.html` : accueil
+- `src/maraudes/index.html` : page « Maraudes à Nantes »
+- `src/devenir-benevole/index.html` : page « Devenir bénévole »
+- `src/404.html` : page d'erreur
+
+Les blocs communs à toutes les pages sont dans `src/_inc/` : `style.css` (styles), `header.html` (logo et menu), `contact.html` (bloc contact), `footer.html`, `script.html`, `sprite.svg` (icônes). Les pages les incluent avec `{{INC nom-du-fichier}}`.
+
 ## Modifier un texte
-Modifiez `src/index.html`, puis lancez `./build.sh` (Node.js requis) pour régénérer `dist/`.
-Pour une retouche rapide, vous pouvez aussi éditer `dist/index.html` directement : le fichier est minifié mais reste lisible.
+Modifiez le fichier de la page dans `src/` (ou le bloc commun dans `src/_inc/`), puis poussez sur `main` : GitHub construit et met en ligne le site. En local, `./build.sh` (Node.js requis) génère `dist/`.
+
+## Ajouter une page
+Copiez `src/maraudes/` vers `src/nouvelle-page/`, adaptez le titre, la description, l'URL canonique et le contenu, ajoutez l'adresse dans `src/sitemap.xml` et un lien dans `src/_inc/header.html`.
 
 ## Ce que fait `.htaccess`
 - Force le HTTPS et le domaine sans `www`.
