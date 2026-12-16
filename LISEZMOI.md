@@ -20,7 +20,7 @@ Pour une retouche rapide, vous pouvez aussi éditer `dist/index.html` directemen
 ## Déploiement automatique (GitHub Actions)
 Chaque `git push` sur `main` construit le site et l'envoie sur le FTP (`.github/workflows/deploy.yml`).
 
-À configurer une fois dans GitHub → *Settings* → *Secrets and variables* → *Actions* :
+À configurer une fois dans GitHub → *Settings* → *Environments* → *prod* (le workflow utilise cet environnement ; des secrets de dépôt fonctionnent aussi) :
 - **Secrets** : `FTP_SERVER` (ex. `ftp.monhebergeur.fr`), `FTP_USERNAME`, `FTP_PASSWORD`.
 - **Variables** (facultatives) : `FTP_SERVER_DIR` = dossier du site sur le serveur, terminé par `/` (ex. `www/` chez OVH, `public_html/` chez o2switch ; `./` par défaut) ; `FTP_PROTOCOL` = `ftps` (par défaut) ou `ftp` si l'hébergeur ne gère pas le FTPS.
 

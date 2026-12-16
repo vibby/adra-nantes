@@ -12,6 +12,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: prod
+      url: https://adra-nantes.fr/
     steps:
       - uses: actions/checkout@v5
 
@@ -30,7 +33,7 @@ jobs:
             [ -n "${!n}" ] || missing="$missing $n"
           done
           if [ -n "$missing" ]; then
-            echo "::error::Secret(s) manquant(s) :$missing. A créer dans Settings > Secrets and variables > Actions > onglet Secrets > New repository secret (pas dans Variables, ni dans un Environment)."
+            echo "::error::Secret(s) manquant(s) :$missing. A créer dans Settings > Secrets and variables > Actions > onglet Secrets > environnement « prod » (ou New repository secret), onglet Secrets et non Variables."
             exit 1
           fi
           case "$FTP_SERVER" in
