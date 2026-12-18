@@ -36,3 +36,8 @@ Chaque `git push` sur `main` construit le site et l'envoie sur le FTP (`.github/
 
 Le déploiement n'envoie que les fichiers modifiés et ne supprime pas les fichiers de l'ancien WordPress : supprimez-les à la main après les avoir sauvegardés.
 On peut aussi relancer un déploiement depuis l'onglet *Actions* → *Déploiement FTP* → *Run workflow*.
+
+## Images
+Le site affiche actuellement des emplacements (`<div class="ph" …>`) à la place des photos : la description indiquée dans chaque emplacement dit quelle photo y mettre.
+Pour remettre une photo, déposez-la dans `src/assets/img/` (de préférence en `.webp` ou `.avif`, 800 px de large au plus) et remplacez l'emplacement par
+`<img src="/assets/img/ma-photo.webp" width="800" height="600" alt="Description de la photo" loading="lazy" decoding="async">`.

@@ -157,3 +157,14 @@ address{font-style:normal}
 .hero.plain::after{display:none}
 .hero.plain .wrap{padding-top:8rem;padding-bottom:3.5rem}
 .legal h2{font-size:1.5rem;margin-top:2.25rem}
+/* emplacements d'images (en attendant les photos) */
+.hero{background:radial-gradient(120% 90% at 70% 20%,#0f6e58 0,#094236 55%,#062b23 100%)}
+.hero::after{display:none}
+.hero:not(.sub){min-height:min(80vh,640px)}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;width:100%;aspect-ratio:4/3;padding:1rem;border-radius:6px;text-align:center;font-size:.85rem;line-height:1.4;color:#5d6d68;background:repeating-linear-gradient(135deg,#eef3f1 0 14px,#e6edea 14px 28px);border:1px dashed #c3d0cb}
+.ph .ico{width:2rem;height:2rem;opacity:.7}
+.dark .ph{color:#9a9db5;background:repeating-linear-gradient(135deg,#15162b 0 14px,#1b1c34 14px 28px);border-color:#34365a}
+.about .ph{aspect-ratio:5/4}
+.ph-avatar{display:grid;place-items:center;width:120px;height:120px;margin:0 auto 1rem;border-radius:50%;background:#e6f2ee;color:var(--g);font-weight:800;font-size:1.7rem;border:1px dashed #a9cfc3}
+.ph-avatar.small{width:64px;height:64px;margin:0;font-size:1.3rem;flex:none}
+.ph-logo{display:inline-flex;align-items:center;height:56px;padding:0 1.1rem;border:1px dashed #b9c6c1;border-radius:6px;color:#4d5c57;font-weight:700;font-size:.95rem;white-space:nowrap}
